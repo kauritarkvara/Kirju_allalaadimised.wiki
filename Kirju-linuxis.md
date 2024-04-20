@@ -1,4 +1,4 @@
-Kirju(kauritarkvara.github.io) pealetõmbamine
+Kirju(veebileht kauritarkvara.github.io/Kirju) pealetõmbamine
 - !Kirju töötab tavalise äpina praegult ainult Linuxis!
 - Tõmba alla lehelt github.com/kauritarkvara/Kirju_allalaadimised Kirju0.2.py ja Kirju.desktop nende failinimedega oma kodukataloogi
 - Ava uus terminali aken ja käivita käsud selles järjekorras mis nad on. Kui küsitakse parooli pane see.
