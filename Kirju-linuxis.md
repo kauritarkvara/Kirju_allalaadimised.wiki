@@ -7,5 +7,5 @@ Kirju(veebileht kauritarkvara.github.io/Kirju) pealetõmbamine
 - `sudo mkdir kauritarkvara`
 - `cd`
 - `sudo cp Kirju0.2.py /usr/share/kauritarkvara`
-- Nüüd peaks Kirju tekkima menüüse. Kui ei proovi taaskäivitust ja kui siis ka ei läbi sammud uuesti
+- Nüüd peaks Kirju tekkima menüüse. Kui ei proovi taaskäivitust ja kui siis ka ei läbi sammud uuesti.
 - Head kirjutamist!
