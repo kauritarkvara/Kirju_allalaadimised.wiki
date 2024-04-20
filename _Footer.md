@@ -1,0 +1,1 @@
+Kirju - Pythoniga tehtud kirjutamiseprogramm, mis on kerge! Versioon 0.2. Veebileht kauritarkvara.github.io/Kirjutamiseprogramm. Litsents on GNU GENERAL PUBLIC LICENSE 3
