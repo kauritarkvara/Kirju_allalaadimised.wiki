@@ -1,1 +1,1 @@
-Welcome to the Kirju_allalaadimised wiki!
+Kui tahad Kirju Linuxile peale tõmmata mine külgreal: Kirju Linuxil
