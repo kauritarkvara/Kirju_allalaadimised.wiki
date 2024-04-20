@@ -1,1 +1,1 @@
-Kui tahad Kirju Linuxile peale tõmmata mine külgreal: Kirju Linuxil
+Kui tahad Kirju Linuxile peale tõmmata mine külgreal: Kirju Linuxis
