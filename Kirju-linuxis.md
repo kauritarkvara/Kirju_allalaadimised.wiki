@@ -1,0 +1,11 @@
+[Kirju](kauritarkvara.github.io/Kirju) pealetõmbamine
+- !Kirju töötab tavalise äpina praegult ainult Linuxis!
+- [Tõmba alla](github.com/kauritarkvara/Kirju_allalaadimised) Kirju0.2.py ja Kirju.desktop nende failinimedega oma kodukataloogi
+- Ava uus terminali aken ja käivita käsud selles järjekorras mis nad on. Kui küsitakse parooli pane see.
+- `sudo cp Kirju.desktop /usr/share/applications`
+- `cd /usr/share`
+- `mkdir kauritarkvara`
+- `cd`
+- `sudo cp Kirju0.2.py /usr/share/kauritarkvara`
+- Nüüd peaks Kirju tekkima menüüse. Kui ei proovi taaskäivitust ja kui siis ka ei läbi sammud uuesti
+- Head kirjutamist!
